@@ -29,3 +29,7 @@ In Studio, set Rendering Quality Level to 21 (or Auto) to see the Future lightin
 
 - This was verified by measuring the file, not by a playtest in Roblox Studio. If a junction still bumps or drops, note the road name and it can be fixed in that spot — connectors are named `Connector road` under their road's model in Explorer.
 - No interiors, no police / traffic / missions — this is the exterior map only.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
